@@ -3,12 +3,13 @@
   "short_name": "不墨迹天气",
   "description": "简洁、清爽、可安装到 iPhone 主屏幕的中文实时天气预报应用，提供未来 24 小时逐小时与最多 15 天连续预报。",
   "lang": "zh-CN",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f2f6fb",
-  "theme_color": "#2f7df6",
+  "theme_color": "#f2f6fb",
   "categories": ["weather", "utilities"],
   "icons": [
     {

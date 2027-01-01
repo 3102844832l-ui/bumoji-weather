@@ -26,8 +26,19 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
     <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-BsdRGDet.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-pdRfnhj6.css">
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('bumoji:preferences:v1');
+          var theme = raw ? JSON.parse(raw).theme : 'system';
+          var isDark = theme === 'dark' || (theme !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C0Nos7jj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DnzYoCrf.css">
   </head>
   <body>
     <div id="root"></div>
