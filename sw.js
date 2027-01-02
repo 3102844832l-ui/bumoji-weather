@@ -1,12 +1,12 @@
 const CACHE_PREFIX = 'bumoji-weather-shell-';
-const CACHE_NAME = 'bumoji-weather-shell-v6-9f970c63';
+const CACHE_NAME = 'bumoji-weather-shell-v6-3eab5388';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/index-C0Nos7jj.js",
-  "./assets/index-DnzYoCrf.css",
-  "./assets/web-BgHDeZio.js",
+  "./assets/index-BNMxN8dd.css",
+  "./assets/index-UXGCRyMW.js",
+  "./assets/web-CkpA5lhd.js",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
